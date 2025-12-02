@@ -3,7 +3,7 @@
 import { createContext } from "react";
 
 const UserContext = createContext({
-  loggedInUser: "Govind",
+  loggedInUser: "Abhishek Tiwari",
 });
 
 export default UserContext;

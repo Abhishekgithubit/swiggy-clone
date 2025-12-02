@@ -27,7 +27,7 @@ const AppLayout = () => {
   useEffect(() => {
     // an api call to get username and password
     const data = {
-      name: "Govind",
+      name: "Abhishek Tiwari",
     };
     setUserName(data.name);
   }, []);

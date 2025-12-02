@@ -2991,7 +2991,7 @@ const AppLayout = ()=>{
     (0, _react.useEffect)(()=>{
         // an api call to get username and password
         const data = {
-            name: "Govind"
+            name: "Abhishek Tiwari"
         };
         setUserName(data.name);
     }, []);
@@ -27402,7 +27402,7 @@ const Header = ()=>{
     const { loggedInUser } = (0, _react.useContext)((0, _userContextDefault.default));
     // selector hook to subscribe to cartSlice / store
     const cartItems = (0, _reactRedux.useSelector)((store)=>store.cart.items);
-    console.log(cartItems);
+    // console.log(cartItems);
     return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
         className: "header",
         children: [
@@ -76442,7 +76442,7 @@ var parcelHelpers = require("@parcel/transformer-js/src/esmodule-helpers.js");
 parcelHelpers.defineInteropFlag(exports);
 var _react = require("react");
 const UserContext = /*#__PURE__*/ (0, _react.createContext)({
-    loggedInUser: "Govind"
+    loggedInUser: "Abhishek Tiwari"
 });
 exports.default = UserContext;
 
@@ -77804,11 +77804,11 @@ parcelHelpers.export(exports, "HELP_API", ()=>HELP_API);
 parcelHelpers.export(exports, "DATA_URL", ()=>DATA_URL);
 parcelHelpers.export(exports, "POPULAR_CUISINES", ()=>POPULAR_CUISINES);
 const LOGO_URL = "https://cdn-icons-png.flaticon.com/128/9425/9425742.png";
-const IMG_CDN_URL = "https://res.cloudinary.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,c_fill/";
-const API_CDN = "https://www.swiggy.com/dapi/restaurants/list/v5?lat=12.962163&lng=79.1506201&page_type=DESKTOP_WEB_LISTING";
+const IMG_CDN_URL = "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_660/";
+const API_CDN = "https://www.swiggy.com/dapi/restaurants/list/v5?lat=28.66500&lng=77.44770&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING";
 const BANNER_API_CDN = "https://www.swiggy.com/mapi/homepage/getCards?lat=12.962163&lng=79.1506201";
 const MENU_API = "https://www.swiggy.com/dapi/menu/pl?page-type=REGULAR_MENU&complete-menu=true&lat=12.962163&lng=79.1506201&restaurantId=";
-const HELP_API = "https://www.swiggy.com/dapi/support/issues/faq?";
+const HELP_API = "https://www.swiggy.com/dapi/support/issues/partner-onboarding?";
 const DATA_URL = "https://www.swiggy.com/dapi/restaurants/list/v5?lat=12.962163&lng=79.1506201&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING";
 const POPULAR_CUISINES = "https://www.swiggy.com/dapi/landing/PRE_SEARCH?lat=12.962163&lng=79.1506201";
 
@@ -77912,7 +77912,7 @@ var _jsxDevRuntime = require("react/jsx-dev-runtime");
 var _spinnersReact = require("spinners-react");
 function BannerShimmer() {
     return /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
-        className: "flex flex-col -mt-16   items-center justify-center",
+        className: "flex flex-col -mt-16 items-center justify-center",
         children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
             className: "banner-shimmer relative banner-text text-center bg-gray-900 text-gray-200 py-14 items-center justify-center text-xl -mt-4",
             children: /*#__PURE__*/ (0, _jsxDevRuntime.jsxDEV)("div", {
@@ -190830,7 +190830,6 @@ parcelHelpers.export(exports, "clearCart", ()=>clearCart);
 parcelHelpers.export(exports, "decreaseItem", ()=>decreaseItem);
 parcelHelpers.export(exports, "increaseItem", ()=>increaseItem);
 var _toolkit = require("@reduxjs/toolkit");
-// ... (previous imports and code)
 const cartSlice = (0, _toolkit.createSlice)({
     name: "cart",
     initialState: {
@@ -190847,7 +190846,7 @@ const cartSlice = (0, _toolkit.createSlice)({
             });
         },
         removeItem: (state, action)=>{
-            const itemIdToRemove = action.payload?.card?.info?.id; // Assuming this is the unique identifier
+            const itemIdToRemove = action.payload?.card?.info?.id;
             if (itemIdToRemove) state.items = state.items.filter((item)=>item?.card?.info?.id !== itemIdToRemove);
         },
         clearCart: (state)=>{
